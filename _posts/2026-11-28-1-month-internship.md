@@ -79,4 +79,4 @@ With no infrastructure to run experiments that stimulate your hardware in differ
 And instead of institutionalizing the learnings from this into test code that carries forward into every future PR, it gets remembered by the most senior guy.
 What happens when he quits?
 
-HIL tests are very important.
+HIL tests are very important. They're a force multiplier for the rest of the team.
