@@ -11,11 +11,11 @@ As a regular person, I'm tired of getting talked down to by "experts". For examp
 
 - "I'm an expert on homelessness and I'm here to tell you that if we make it legal to set up a tent anywhere in the city, the number of people illegally camping will go down."
 
-- "I'm [The Honourable Justice Lori Anne Thomas]([url](https://cba.org/sections/women-lawyers/madam-justice/the-honourable-lori-anne-thomas/)) and I'm here to tell you that a 9 day jail sentence[^1]
+- "I'm [The Honourable Justice Lori Anne Thomas]([url](https://cba.org/sections/women-lawyers/madam-justice/the-honourable-lori-anne-thomas/)) and I'm here to tell you that a 300-day jail sentence (203 days of actual custody)[^1]
 is an appropriate punishment for a man with a
 'lengthy and serious criminal record, including persistent violent offending despite repeated sanctions'[^2]
-that 'was on two probation orders at the time'[^2]
-when he 'randomly attacked a woman during daylight'[^2]"
+who 'was on two probation orders at the time'[^2]
+when he committed 'a random attack on a woman during daylight'[^2]"
 
-[^1]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 8, <https://canlii.ca/t/kn94d#par8>, retrieved on 2026-11-28
+[^1]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 16, <https://canlii.ca/t/kn94d#par16>, retrieved on 2026-11-28
 [^2]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 4, <https://canlii.ca/t/kn94d#par4>, retrieved on 2026-11-28
