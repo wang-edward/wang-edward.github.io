@@ -14,7 +14,7 @@ Firstly, oral conversations require you to follow the cadence of the conversatio
 It's important to say something when it's you turn, even if you don't have any new ideas.
 This is antithetical to deep thinking and problem solving. It's kinda like the postgame interview joke:
 
-{% include embed.html url="https://www.youtube.com/watch?v=d_fiCr2wHY8" %}
+{% include embed.html url="https://www.youtube.com/embed/d_fiCr2wHY8" %}
 
 Secondly, it's very hard to remember what was said in the conversation. You have to be memorizing and understanding at the same time.
 If you miss something or don't understand it right away you won't understand the next part.
