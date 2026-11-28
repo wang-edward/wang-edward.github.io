@@ -17,5 +17,7 @@ is an appropriate punishment for a man with a
 who 'was on two probation orders at the time'[^2]
 when he committed 'a random attack on a woman during daylight'[^2]"
 
+Anyone with a brain can tell that these are bad, incorrect ideas that make our society worse.
+
 [^1]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 16, <https://canlii.ca/t/kn94d#par16>, retrieved on 2026-11-28
 [^2]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 4, <https://canlii.ca/t/kn94d#par4>, retrieved on 2026-11-28
