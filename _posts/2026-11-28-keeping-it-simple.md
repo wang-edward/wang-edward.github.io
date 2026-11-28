@@ -11,7 +11,7 @@ As a regular person, I'm tired of getting talked down to by "experts". For examp
 
 - "I'm an expert on homelessness and I'm here to tell you that if we make it legal to set up a tent anywhere in the city, the number of people illegally camping will go down."
 
-- "I'm [The Honourable Justice Lori Anne Thomas]([url](https://cba.org/sections/women-lawyers/madam-justice/the-honourable-lori-anne-thomas/)) and I'm here to tell you that 203 days of custody[^1]
+- "I'm [The Honourable Justice Lori Anne Thomas](https://cba.org/sections/women-lawyers/madam-justice/the-honourable-lori-anne-thomas/) and I'm here to tell you that 203 days of custody[^1]
 is an appropriate punishment for a man with a
 'lengthy and serious criminal record, including persistent violent offending despite repeated sanctions'[^2]
 who 'was on two probation orders at the time'[^2]
