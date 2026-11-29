@@ -19,5 +19,10 @@ when he committed 'a random attack on a woman during daylight'[^2]"
 
 Anyone with a brain can tell that these are bad, incorrect ideas that make our society worse.
 
+I don't subscribe to the belief that everything in our society is more complicated than it seems.
+And that ideas that are **obviously bad** are actually good if someone has done a PhD thesis that advocates for them.
+
+Keep it simple bro
+
 [^1]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 16, <https://canlii.ca/t/kn94d#par16>, retrieved on 2026-11-28
 [^2]: R. v. Hunte, 2026 ONCJ 562 (CanLII), at para 4, <https://canlii.ca/t/kn94d#par4>, retrieved on 2026-11-28
