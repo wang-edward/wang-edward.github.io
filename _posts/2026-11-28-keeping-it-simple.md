@@ -19,8 +19,8 @@ when he committed 'a random attack on a woman during daylight'[^2]"
 
 Anyone with a brain can tell that these are bad, incorrect ideas that make our society worse.
 
-I don't subscribe to the belief that everything in our society is more complicated than it seems.
-And that ideas that are **obviously bad** are somehow good if somebody has done a PhD thesis that advocates for them.
+I don't subscribe to the belief that everything in our society is secretly more complicated than it seems,
+or that obviously bad ideas become good just because somebody wrote a PhD thesis defending them.
 
 Keep it simple bro
 
