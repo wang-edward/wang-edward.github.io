@@ -17,4 +17,5 @@ Whenever I have a negative thought, first I ask myself 5 things:
 5. Did I get social interaction today?
 
 And if all 5 haven’t been met then I disregard the thought.
-It doesn't have epistemic value, it's just a function of my bad state.
+It isn't a representation of reality, and it shouldn't be considered true or false.
+It isn't a thought at all. It's just an artifact of a bad state.
