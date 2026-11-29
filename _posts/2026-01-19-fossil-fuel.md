@@ -6,7 +6,7 @@ categories: media
 
 Fossil fuel is actually renewable energy because the production is pipelined.
 
-If it takes 1 million years from the time an animal dies at time N, then the fuel will "mature" at N+1e9
+If it takes 1 million years from the time an animal dies at time N, then the fuel will "mature" at N+1e6
 
 Animals have been continuously dying since the beginning of time, so we actually "produce" a stable amount of fossil fuel every day.
 
