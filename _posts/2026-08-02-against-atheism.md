@@ -11,7 +11,7 @@ This position couldn't be farther from the truth.
 Throughout all of history, humans have had a longing for something supernatural.
 Ancient Egyptians worshipped the sun.
 The Aztecs sacrificed their own children.
-Ancient Greeks put on the Olympics to honor Zeus.
+Ancient Greeks put on the Olympics to honor their gods.
 
 There is clearly a need within the human psyche for supernatural meaning.
 It isn't **weird** to search for God.
